@@ -1,0 +1,9 @@
+node_modules
+.next
+next-env.d.ts
+.env*
+*.key
+*.tsbuildinfo
+.vercel
+.DS_Store
+public/snapshot.json

@@ -1,0 +1,33 @@
+{
+  "name": "options-mapper",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev -p 3201",
+    "build": "node scripts/build.mjs",
+    "start": "next start -p 3201",
+    "snapshot": "node server/snapshot.mjs",
+    "test": "node --import tsx --test tests/model.test.ts tests/brokers.test.ts"
+  },
+  "engines": {
+    "node": ">=20.9"
+  },
+  "dependencies": {
+    "@fontsource-variable/geist": "^5.2.5",
+    "@fontsource-variable/inter": "^5.2.5",
+    "@fontsource-variable/source-serif-4": "^5.2.5",
+    "lightweight-charts": "^5.0.8",
+    "lucide-react": "^0.577.0",
+    "next": "^16.5.3",
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "@types/react": "^19.2.4",
+    "@types/react-dom": "^19.2.3",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  },
+  "license": "MIT"
+}

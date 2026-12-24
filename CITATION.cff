@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: Options Mapper
+message: If you use this software, please cite it as below.
+type: software
+authors:
+  - name: OpenFinance
+    website: https://openfinance.tech
+repository-code: https://github.com/openfinance-tech/options-mapper
+url: https://openfinance.tech/mainframe
+abstract: >-
+  Self-hosted options planner. Drag a price target on a chart and see every
+  option trade that fits a budget, with profit, loss and break-even. Crypto
+  uses paper money; it never places a real order.
+keywords:
+  - options
+  - options-trading
+  - paper-trading
+  - deribit
+  - self-hosted
+license: MIT
+version: 1.0.0
+date-released: "2026-12-24"
